@@ -18,7 +18,7 @@ This informs how to correctly represent glyphs as `<neume>` and `<nc>` MEI tags,
 
 
 |  Type   | Options | Default |
-|:-------:|:---:|
+|:-------:|:-------:|:-------:|
 | Choice |[[`Complex Neumes`](ClassifierSpecs#Complex), [`Neume Components`](ClassifierSpecs#Components), [`Neume Mappings`](ClassifierSpecs#Mappings)]| [`Neume Components`](ClassifierSpecs#Components)|
 
 ---
