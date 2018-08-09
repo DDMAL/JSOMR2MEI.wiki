@@ -17,13 +17,30 @@ A neume classifier specification refers to a specific form for classifying neume
 ---
 ## Specs at a Glance
 
-|                   |
-|:-:                |
-| ![][punctum]      |
-
+|                       |Name       | 
+|:-:                    |:-         |
+| ![][punctum]          | Punctum   |
+| ![][clivis]           | Clivis   |
+| ![][pes]              | Pes   |
+| ![][scandicus]        | Scandicus   |
+| ![][climicus]         | Climicus   |
+| ![][torculus]         | Torculus   |
+| ![][porrectus]        | Porrectus   |
 
 
 
 
 <!-- images -->
+
+<!-- primitive neumes -->
 [punctum]: images/punctum.png
+[inclinatum]: images/inclinatum.png
+[ligature]: images/ligature.png
+
+<!-- complex neumes -->
+[clivis]: images/clivis.png
+[pes]: images/pes.png
+[scandicus]: images/scandicus.png
+[climicus]: images/climicus.png
+[torculus]: images/torculus.png
+[porrectus]: images/porrectus.png
