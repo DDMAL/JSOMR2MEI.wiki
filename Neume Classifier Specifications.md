@@ -3,12 +3,12 @@ A neume classifier specification refers to a specific form for classifying neume
 We recommend you use [`Neume Components`](ClassifierSpecs#Components) whenever feasible.
 
 ---
-##Neume Based
+## Neume Based
 
 
 ---
-##Neume Component Based
+## Neume Component Based
 
 
 ---
-##Neume Mappings
+## Neume Mappings
