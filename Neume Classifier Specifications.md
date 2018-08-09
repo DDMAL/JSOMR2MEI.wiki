@@ -15,18 +15,34 @@ A neume classifier specification refers to a specific form for classifying neume
 
 
 ---
-## Specs at a Glance
+## Neumes at a Glance
 
 |                       |Name       | 
-|:-:                    |:-         |
+|:-:                    |:-:        |
 | ![][punctum]          | Punctum   |
 | ![][clivis]           | Clivis   |
 | ![][pes]              | Pes   |
 | ![][scandicus]        | Scandicus   |
-| ![][climicus]         | Climicus   |
+| ![][climacus]         | Climacus   |
 | ![][torculus]         | Torculus   |
 | ![][porrectus]        | Porrectus   |
 
+
+Sideways
+
+|Punctum|Clivis|Pes|Scandicus|Climacus|Torculus|Porrectus|
+|:-:    |:-;   |:-:|:-:      |:-:     ||:-:    |:-:      |
+|![][punctum]|![][clivis]|![][pes]|![][scandicus]|![][climacus]|![][torculus] | ![][porrectus] |
+
+|                       |Name       | 
+|:-:                    |:-:        |
+| ![][punctum]          | Punctum   |
+| ![][clivis]           | Clivis   |
+| ![][pes]              | Pes   |
+| ![][scandicus]        | Scandicus   |
+| ![][climacus]         | Climacus   |
+| ![][torculus]         | Torculus   |
+| ![][porrectus]        | Porrectus   |
 
 
 
@@ -41,6 +57,6 @@ A neume classifier specification refers to a specific form for classifying neume
 [clivis]: images/clivis.png
 [pes]: images/pes.png
 [scandicus]: images/scandicus.png
-[climicus]: images/climicus.png
+[climacus]: images/climacus.png
 [torculus]: images/torculus.png
 [porrectus]: images/porrectus.png
