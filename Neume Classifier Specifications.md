@@ -24,9 +24,9 @@ This approach requires the user to split all *complex glyphs* into *simple glyph
 
 For example, if presented with a **torculus resupinus**, first the glyph would be split into 3 *simple glyphs*, classified as 2 punctums and a ligature 2nd as shown below.
 
-| Initial Glyph           | After Splitting        | Classification |
-| :-------------          | :-------------         | :-------------:|
-|![][e_torculus_resupinus]| ![][p1] ![][p2] ![][p3]| neume.punctum<br>neume.ligature2<br>neume.punctum<br> |
+| Initial Glyph           | After Splitting       | Classification                                        |
+|:-----------------------:|:---------------------:|:-----------------------------------------------------:|
+|![][e_torculus_resupinus]|![][p1] ![][p2] ![][p3]|*neume.punctum<br>neume.ligature2<br>neume.punctum<br>*|
 
 Following classification, the new list of *simple glyphs* are then automatically regrouped based on their relative closeness to each other, and on heuristic grouping rules for `ligature` and `inclinatum` *neume components*.
 
