@@ -43,7 +43,7 @@ The second approach attempts to classify *complex glyphs* as components without 
 
 | Initial Glyph     | Classification
 | :------------- | :------------- |
-|![][e_torculus_resupinus]| `neume.punctum.u2.ligature2.u2.punctum`|
+|![][e_torculus_resupinus]|*neume.punctum.u2.ligature2.u2.punctum*|
 
 After classification, the *neume component* positions are interpreted from the overall bounding box, and any multi-pitch glyphs are found from the contour interval tags in the name.
 
