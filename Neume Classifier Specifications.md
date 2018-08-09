@@ -59,8 +59,8 @@ This approach should be used only when the first cannot be as it relies on ident
 ## Neumes at a Glance
 
 
-| Punctum | Clivis | Pes | Scandicus | Climacus | Torculus | Porrectus |
-|:-------:|:------:|:---:|:---------:|:-------:||:--------:|:---------:|
+| Punctum     | Clivis     | Pes     | Scandicus     | Climacus     | Torculus      | Porrectus      |
+|:-----------:|:----------:|:-------:|:-------------:|:------------:|:-------------:|:--------------:|
 | ![][punctum]| ![][clivis]| ![][pes]| ![][scandicus]| ![][climacus]| ![][torculus] | ![][porrectus] |
 
 ## Syntax Cheat Sheet
@@ -75,11 +75,11 @@ The following naming formulas demonstrate how to properly name neumes in the int
 | `#`         | pitch interval (only in ligatures)
 
 
-| Examples      |              | | | |
-|:-------------:|:-------------| |:-:|
-|![][e_punctum] | *neume.punctum* | |![][e_porrectus] | *neume.ligature3 <br> neume.punctum*|
-|![][e_climacus] | *neume.punctum <br> neume.inclinatum <br> neume.inclinatum* | |![][e_complex]       |*neume.punctum <br> neume.punctum <br> neume.ligature4 <br> neume.punctum  <br> neume.punctum*
-|![][e_torculus] |*neume.punctum<br>neume.punctum <br> neume.punctum*|
+| Examples       |              | |   |   |
+|:--------------:|:-------------|-|:-:|:-:|
+|![][e_punctum]  | *neume.punctum* | |![][e_porrectus] | *neume.ligature3 <br> neume.punctum* |
+|![][e_climacus] | *neume.punctum <br> neume.inclinatum <br> neume.inclinatum* | |![][e_complex]       |*neume.punctum <br> neume.punctum <br> neume.ligature4 <br> neume.punctum  <br> neume.punctum*|
+|![][e_torculus] |*neume.punctum<br>neume.punctum <br> neume.punctum*| | | |
 
 
 
