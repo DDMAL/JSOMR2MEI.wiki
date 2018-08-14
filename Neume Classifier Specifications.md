@@ -171,7 +171,7 @@ The second approach attempts to classify *connected components* as *neume compon
 
 | Initial Glyph  | Classification
 | :------------- | :------------- |
-|![e_torculus_resupinus]|*neume.punctum.u2.ligature2.u2.punctum*|
+|![e_torculus_resupinus]|*neume.punctum.u2.<br>ligature2.u2.punctum*|
 
 
 In contrast from the previous, the *neume component* positions are interpreted from relative zones within the overall bounding box. Any multi-pitched glyphs are found from the contour interval tags in the name.
