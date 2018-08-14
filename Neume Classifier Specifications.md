@@ -70,8 +70,8 @@ A pes is a series of two ascending pitches. Its appearance (`@`) depends on whet
 
 * ***Subpunctis*** - `neume.pes.@.subpunctis.CI.CI.CI`
 
-| Glyph      | Class           |   | Glyph       | Class                             |
-|:-:         | :-:             |:-:| :-:         | :-:                               |
+| Glyph | Class |   | Glyph | Class |
+|:-:    | :-:   |:-:| :-:   | :-:   |
 | ![p_pes_a] | `neume.pes.a.2` | | ![p_pes_sa] | `neume.pes.a.subpunctis.u2.d2.d2` |
 | ![p_pes_b] | `neume.pes.b.3` | | ![p_pes_sb] | `neume.pes.b.subpunctis.u3.d3.d2` |
 
@@ -83,8 +83,8 @@ A scandicus is a series of three or more ascending pitches.
   * ***Subpunctis*** - `neume.scandicus.subpunctis.CI.CI.CI.CI`
 
 
-| Glyph | Class | | Glyph | Class |
-|:-:    | :-:   | | :-:   | :-:   |
+| Glyph | Class |   | Glyph | Class |
+|:-:    | :-:   |:-:| :-:   | :-:   |
 | ![p_sca_1] | `neume.scandicus.2.2` |  | ![p_sca_f1] | `neume.scandicus.flexus.u2.u2.d2` |
 | ![p_sca_2] | `neume.scandicus.2.3` |  | ![p_sca_f2] | `neume.scandicus.flexus.u2.u3.d4` |
 | ![p_sca_s] | `neume.scandicus.subpunctis.u3.u2.d2.d2` |
@@ -95,8 +95,8 @@ A climacus is a series of three or more descending pitches.
 
   * ***Resupinas*** - `neume.climacus.resupinus.CI.CI.CI`
 
-| Glyph | Class | | Glyph | Class
-|:-:    | :-:   | | :-:   | :-:
+| Glyph | Class |   | Glyph | Class
+|:-:    | :-:   |:-:| :-:   | :-:
 | ![p_clim_1] | `neume.climacus.3.2` | | ![p_clim_r1] | `neume.climacus.resupinus.d2.d2.u2` |
 |![p_clim_2] | `neume.climacus.2.2.2` |
 #### `neume.torculus.#.#`
@@ -106,8 +106,8 @@ A torculus is an ascending pitch followed by a descending pitch. When used with 
 * ***Resupinas*** - `neume.torculus.@.resupinus.CI.CI.CI`
 
 
-| Glyph | Class | | Glyph | Class
-|:-:    | :-:   | | :-:   | :-:
+| Glyph | Class |   | Glyph | Class
+|:-:    | :-:   |:-:| :-:   | :-:
 | ![p_tor_1] | `neume.torculus.2.2` |  | ![p_tor_ra]| `neume.torculus.resupinus.a.u2.d4.u2`|
 | ![p_tor_2] | `neume.torculus.2.3` | | ![p_tor_rb] | `neume.torculus.resupinus.b.u2.d3.u2` |
 
@@ -117,8 +117,8 @@ A torculus is an ascending pitch followed by a descending pitch. Its appearance 
 
 * ***Flexus*** - `neume.porrectus.@.flexus.CI.CI.CI`
 
-| Glyph | Class | | Glyph | Class
-|:-:    | :-:   | | :-:   | :-:
+| Glyph | Class |   | Glyph | Class
+|:-:    | :-:   |:-:| :-:   | :-:
 | ![p_por_a] | `neume.porrectus.a.3.3` | | ![p_por_fa] | `neume.porrectus.a.flexus.d3.u2.d2` |
 | ![p_por_b] | `neume.porrectus.b.2.2` | |
 
@@ -126,8 +126,8 @@ A torculus is an ascending pitch followed by a descending pitch. Its appearance 
 
 A pressus is a repeated pitch followed by a descending pitch. Its appearance (`@`) is determined by whether the final pitch is a punctum (`a`), or an inclinatum (`b`).
 
-| Glyph | Class | | Glyph | Class
-|:-:    | :-:   | | :-:   | :-:
+| Glyph | Class |   | Glyph | Class
+|:-:    | :-:   |:-:| :-:   | :-:
 | ![p_pre_a] | `neume.pressus.a.2` | | ![p_pre_b] | `neume.pressus.b.2` |
 
 ### Compound Neumes
@@ -136,8 +136,8 @@ A compound neume covers any situation in which a neume doesn't fully resemble an
 
 This case is generalized to include only a list of `CI`'s, and as a result, no modifiers or visual information can be encoded in its class name. The general syntax is `neume.compound.CI.CI. ...`
 
-| Glyph | Class | | Glyph | Class
-|:-:    | :-:   | | :-:   | :-:
+| Glyph | Class |   | Glyph | Class
+|:-:    | :-:   |:-:| :-:   | :-:
 | ![p_com_1] | `neume.compound.u2.d2.u2.u2.d2` | | ![p_com_2] | `neume.compound.d3.u2.u2` |
 | ![p_com_3] | `neume.compound.d2.u2.u2.d4.u2` | | ![p_com_4] | `neume.compound.u2.d2.d2.d2.u2` |
 
@@ -193,8 +193,8 @@ The following naming formulas demonstrate how to properly name neumes in the int
 | `#`         | pitch interval (only in ligatures)
 
 
-| Examples      |              | | Examples |   |
-|:-------------:|:------------:| | :-:      |:-:|
+| Examples      |              |   | Examples |   |
+|:-------------:|:------------:|:-:| :-:      |:-:|
 |![e_punctum]|*neume.punctum*| |![e_climacus]| *neume.punctum, neume.inclinatum,<br>neume.inclinatum* |
 |![e_torculus]|*neume.punctum, neume.punctum,<br>neume.punctum*| |![e_porrectus]| *neume.ligature3, neume.punctum* |
 |![e_complex]|*neume.punctum, neume.punctum,<br>neume.ligature4, neume.punctum,<br> neume.punctum*| | |
@@ -212,8 +212,8 @@ This can extend to include many components
 | `CI`         | pitch shift for next component (u - up, d - down, s - same)<br>i.e. u2, d5, s1
 
 
-| Examples      |              | | Examples |   |
-|:-------------:|:------------:| | :-:      |:-:|
+| Examples      |              |   | Examples |   |
+|:-------------:|:------------:|:-:| :-:      |:-:|
 |![e_punctum]       |*neume.punctum* | |![e_climacus]      |<br> *neume.punctum*,<br>*neume.inclinatum*,<br>*neume.inclinatum*<br> or <br>*neume.punctum.d2.inclinatum.d2.inclinatum*|
 |![e_torculus]      |*neume.punctum.u3.punctum.d2.punctum*| |![e_porrectus]     |*neume.ligature3.u2.punctum*|
 |![e_complex]       |*neume.punctum.u2.punctum.u3.<br>ligature4.u2.punctum.d2.punctum* | | |
