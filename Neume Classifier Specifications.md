@@ -71,7 +71,7 @@ A pes is a series of two ascending pitches. Its appearance (`@`) depends on whet
 * ***Subpunctis*** - `neume.pes.@.subpunctis.CI.CI.CI`
 
 | Glyph | Class | | Glyph | Class |
-|:-:    | :-:   | | :-:   | :-: |
+|:-:    | :-:   | | :-:   | :-:   |
 | ![p_pes_a] | `neume.pes.a.2` | | ![p_pes_sa] | `neume.pes.a.subpunctis.u2.d2.d2` |
 | ![p_pes_b] | `neume.pes.b.3` | | ![p_pes_sb] | `neume.pes.b.subpunctis.u3.d3.d2` |
 
@@ -83,11 +83,11 @@ A scandicus is a series of three or more ascending pitches.
   * ***Subpunctis*** - `neume.scandicus.subpunctis.CI.CI.CI.CI`
 
 
-| Glyph | Class | | Glyph | Class
-|:-:    | :-:   | | :-:   | :-:
+| Glyph | Class | | Glyph | Class |
+|:-:    | :-:   | | :-:   | :-:   |
 | ![p_sca_1] | `neume.scandicus.2.2` | | ![p_sca_f1] | `neume.scandicus.flexus.u2.u2.d2` |
 | ![p_sca_2] | `neume.scandicus.2.3` | | ![p_sca_f2] | `neume.scandicus.flexus.u2.u3.d4` |
-| ![p_sca_s] | `neume.scandicus.subpunctis.u3.u2.d2.d2`
+| ![p_sca_s] | `neume.scandicus.subpunctis.u3.u2.d2.d2` |
 
 #### `neume.climacus.#.#`
 
