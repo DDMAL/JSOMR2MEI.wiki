@@ -70,8 +70,8 @@ A pes is a series of two ascending pitches. Its appearance (`@`) depends on whet
 
 * ***Subpunctis*** - `neume.pes.@.subpunctis.CI.CI.CI`
 
-| Glyph | Class | | Glyph | Class |
-|:-:    | :-:   | | :-:   | :-:   |
+| Glyph      | Class           | | Glyph       | Class                             |
+|:-:         | :-:             | | :-:         | :-:                               |
 | ![p_pes_a] | `neume.pes.a.2` | | ![p_pes_sa] | `neume.pes.a.subpunctis.u2.d2.d2` |
 
 
