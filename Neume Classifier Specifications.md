@@ -82,11 +82,10 @@ A scandicus is a series of three or more ascending pitches.
   * ***Flexus*** - `neume.scandicus.flexus.CI.CI.CI`
   * ***Subpunctis*** - `neume.scandicus.subpunctis.CI.CI.CI.CI`
 
-
 | Glyph | Class |   | Glyph | Class |
 |:-:    | :-:   |:-:| :-:   | :-:   |
-| ![p_sca_1] | `neume.scandicus.2.2` |  | ![p_sca_f1] | `neume.scandicus.flexus.u2.u2.d2` |
-| ![p_sca_2] | `neume.scandicus.2.3` |  | ![p_sca_f2] | `neume.scandicus.flexus.u2.u3.d4` |
+| ![p_sca_1] | `neume.scandicus.2.2` | | ![p_sca_f1] | `neume.scandicus.flexus.u2.u2.d2` |
+| ![p_sca_2] | `neume.scandicus.2.3` | | ![p_sca_f2] | `neume.scandicus.flexus.u2.u3.d4` |
 | ![p_sca_s] | `neume.scandicus.subpunctis.u3.u2.d2.d2` |
 
 #### `neume.climacus.#.#`
