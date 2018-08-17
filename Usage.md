@@ -47,8 +47,8 @@ Separate glyphs into connected components. Split into *simple glyphs* (if using 
 | :-:  | :-:    | :-:     | :-:   |
 | `Binarization` | *RGB image* | *B&W image* | Any job that converts an RGB image into a ONEBIT or Greyscale image is sufficient. The input image should be an isolated layer of neumes. |
 | `CC Analysis` | *B&W image* | *Glyphs*|_|
-| `Diagonal Splitting` | *Glyphs* | *Glyphs* | **Only include this job if using the [Split Component Based](https://github.com/DDMAL/JSOMR2MEI/wiki/Neume-Classifier-Specifications#split-component) spec.** Use the default settings or see the wiki for an in depth explanation on how to use `diagonal-splitting`.
-| `Classifier` | *Glyphs*<br><br>*Training data*<br><br>*Feature weights* | *Classified Glyphs* | See [classifier specs](https://github.com/DDMAL/JSOMR2MEI/wiki/Neume-Classifier-Specifications) for more details on how to properly classify training data. |
+| `Diagonal Splitting` | *Glyphs* | *Glyphs* | **Only include this job if using the [Split Component Based](Neume-Classifier-Specifications#split-component) spec.** Use the default settings or see the wiki for an in depth explanation on how to use `diagonal-splitting`.
+| `Classifier` | *Glyphs*<br><br>*Training data*<br><br>*Feature weights* | *Classified Glyphs* | See [classifier specs](Neume-Classifier-Specifications) for more details on how to properly classify training data. |
 
 ##### 3. Pitchfinding & Mei generation
 Combine the outputs of the previous two steps to find neume pitches. Generate the final MEI document from the JSOMR input including all information about page elements. This is more or less a pass through process without any need for
