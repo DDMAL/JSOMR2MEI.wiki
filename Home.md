@@ -8,5 +8,5 @@ Table of Contents
 
 [Installation](Installation)\
 [JSOMR](JSOMR)\
-[Classifier Specifications](ClassifierSpecs)\
+[Classifier Specifications](Neume-Classifier-Specifications)\
 [Usage](Usage)

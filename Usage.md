@@ -26,7 +26,7 @@ This informs how to correctly translate neume classes into its corresponding MEI
 
 ![OMR_wf]
 
-The exact process for converting image layers into MEI is highly dependant upon the [classifier spec](https://github.com/DDMAL/JSOMR2MEI/wiki/Neume-Classifier-Specifications) to be used. Each spec has different needs and works best under certain conditions. However the basic workflow of the OMR process can be generalized into the following steps:
+The exact process for converting image layers into MEI is highly dependant upon the [classifier spec](Neume-Classifier-Specifications) to be used. Each spec has different needs and works best under certain conditions. However the basic workflow of the OMR process can be generalized into the following steps:
 
 
 
@@ -47,7 +47,7 @@ Separate glyphs into connected components. Split into *simple glyphs* (if using 
 | :-:  | :-:    | :-:     | :-:   |
 | `Binarization` | *RGB image* | *B&W image* | Any job that converts an RGB image into a ONEBIT or Greyscale image is sufficient. The input image should be an isolated layer of neumes. |
 | `CC Analysis` | *B&W image* | *Glyphs*|_|
-| `Diagonal Splitting` | *Glyphs* | *Glyphs* | **Only include this job if using the [Split Component Based](https://github.com/DDMAL/JSOMR2MEI/wiki/Neume-Classifier-Specifications#split) spec.** Use the default settings or see the wiki for an in depth explanation on how to use `diagonal-splitting`.
+| `Diagonal Splitting` | *Glyphs* | *Glyphs* | **Only include this job if using the [Split Component Based](https://github.com/DDMAL/JSOMR2MEI/wiki/Neume-Classifier-Specifications#split-component) spec.** Use the default settings or see the wiki for an in depth explanation on how to use `diagonal-splitting`.
 | `Classifier` | *Glyphs*<br><br>*Training data*<br><br>*Feature weights* | *Classified Glyphs* | See [classifier specs](https://github.com/DDMAL/JSOMR2MEI/wiki/Neume-Classifier-Specifications) for more details on how to properly classify training data. |
 
 ##### 3. Pitchfinding & Mei generation
