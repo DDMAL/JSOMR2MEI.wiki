@@ -12,13 +12,13 @@ Given a JSOMR file that contains `glyphs`, `page` and `staves`, generates and ou
 **MEI** - a [`MEI`](http://music-encoding.org/) file  
 This file is generated according to the [MEI 4.0](http://music-encoding.org/guidelines/dev/content/) specifications for Neume Notation.
 
-### Settings
-**[Classifcation Spec](neume-classification-specification)**  
+<!-- ### Settings
+**[Classifcation Spec](neume-classifier-specification)**  
 This informs how to correctly translate neume classes into its corresponding MEI tags, including information like relative pitches, multi-pitch neumes, and positioning.
 
 | Type | Options | Default |
 |:-------:|:-------:|:-------:|
-| Choice |[[`Complex Neumes`](ClassifierSpecs#Complex), [`Neume Components`](ClassifierSpecs#Components), [`Neume Mappings`](ClassifierSpecs#Mappings)]| [`Neume Components`](ClassifierSpecs#Components)|
+| Choice |[[`Complex Neumes`](ClassifierSpecs#Complex), [`Neume Components`](ClassifierSpecs#Components), [`Neume Mappings`](ClassifierSpecs#Mappings)]| [`Neume Components`](ClassifierSpecs#Components)| -->
 
 ---
 
@@ -26,7 +26,7 @@ This informs how to correctly translate neume classes into its corresponding MEI
 
 ![OMR_wf]
 
-The exact process for converting image layers into MEI is highly dependant upon the [classification spec](neume-classification-specification) to be used. Each spec has different needs and works best under certain conditions. However the basic workflow of the OMR process can be generalized into the following steps:
+The exact process for converting image layers into MEI is highly dependant upon the [classifier spec](neume-classifier-specification) to be used. Each spec has different needs and works best under certain conditions. However the basic workflow of the OMR process can be generalized into the following steps:
 
 
 
@@ -35,7 +35,7 @@ Apply image processing to image of staves. Find staves using Miyao algorithm. Pr
 
 | Jobs | Inputs | Outputs | Notes |
 | :-:  | :-:    | :-:     | :-:   |
-| `Binarization` | *RGB image* | *B&W image* | Any job from this category of jobs that converts an RGB image into a ONEBIT or Greyscale image is sufficient. The input image should be an isolated layer of staves. |
+| `Binarization` | *RGB image* | *B&W image* | Any job that converts an RGB image into a ONEBIT or Greyscale image is sufficient. The input image should be an isolated layer of staves. |
 | `Dilation` |  *B&W image* | *Dilated image*| Setting the dilation `Amount` higher than the default of 3 can help in recognizing thin staff lines, but also increases the likelihood of false line positives from noise on the page. In this scenario, it might be helpful to add a `Despeckle` job before or after this job to remove noise. |
 | `Miyao Staff Finder` |  *Dilated image* | *Comprehensive miyao results*|_|
 | `Staff Processor` |  *Comprehensive miyao results* | *JSOMR [`page`, `staves`]* | It is essential that `Interpolation` is set to true. |
@@ -45,10 +45,10 @@ Separate glyphs into connected components. Split into *simple glyphs* (if using 
 
 | Jobs | Inputs | Outputs | Notes |
 | :-:  | :-:    | :-:     | :-:   |
-| `Binarization` | *RGB image* | *B&W image* | Any job from this category of jobs that converts an RGB image into a ONEBIT or Greyscale image is sufficient. The input image should be an isolated layer of neumes. |
+| `Binarization` | *RGB image* | *B&W image* | Any job that converts an RGB image into a ONEBIT or Greyscale image is sufficient. The input image should be an isolated layer of neumes. |
 | `CC Analysis` | *B&W image* | *Glyphs*|_|
-| `Diagonal Splitting` | *Glyphs* | *Glyphs* | **Only include this job if using the [Split Component Based](neume-classification-specification#split) spec.** Use the default settings or see the wiki for an in depth explanation on how to use `diagonal-splitting`.
-| `Classifier` | *Glyphs*<br><br>*Training data*<br><br>*Feature weights* | *Classified Glyphs* | See [classification specs](neume-classification-specification) for more details on how to properly classify training data. |
+| `Diagonal Splitting` | *Glyphs* | *Glyphs* | **Only include this job if using the [Split Component Based](neume-classifier-specification#split) spec.** Use the default settings or see the wiki for an in depth explanation on how to use `diagonal-splitting`.
+| `Classifier` | *Glyphs*<br><br>*Training data*<br><br>*Feature weights* | *Classified Glyphs* | See [classifier specs](neume-classifier-specification) for more details on how to properly classify training data. |
 
 ##### 3. Pitchfinding & Mei generation
 Combine the outputs of the previous two steps to find neume pitches. Generate the final MEI document from the JSOMR input including all information about page elements. This is more or less a pass through process without any need for
