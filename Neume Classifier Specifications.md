@@ -1,18 +1,16 @@
-A neume classifier specification refers to a method for categorizing neume glyphs into helpful class names. As of now these are [`Component Based`](#component-based) and [`Neume Based`](#neume-based).
+A neume classifier specification refers to a method for categorizing neume glyphs into class names. These are divided into 3 types, based on the grouping and splitting processes applied to a page's *connected components* before classification.  
 
-<!-- and [`Neume Mappings`](#neume-mappings). -->
+These specifications are [`Split Component`](#split-component), [`Non-Split Component`](#non-split-component) and [`Neume`](#neumed) based.
 
-
-<!-- [`Component Based`](#component-based) classification are recommend for creating training data, as their features  -->
-
-#### Helpful Terminology  
+#### Terminology  
 * *glyph* - a binary image or portion of an image stored inside a [Gamera image](https://gamera.informatik.hsnr.de/docs/gamera-docs/image_api.html)
 
 * *connected component* - a type of glyph in which every pixel is fully attached without gaps  
-The [`rodan`](https://github.com/DDMAL/Rodan) job `cc_analysis` separates every grouping of black pixels in an image and generates a list of glyphs
+The [`rodan`](https://github.com/DDMAL/Rodan) job `CC Analysis` separates every grouping of black pixels in an image into a list of connected glyphs
 
 * *simple glyph* - a glyph classifiable as a single [*neume component*](#neume-component)
 * *complex glyph* - a glyph classifiable as multiple [*neume components*](#neume-component)
+
 
 #### Neume Components
 A Neume Component is any of a set of basic neume glyphs `[punctum. inclinatum, ligature]`. From only these components, all neumes can be constructed. Ligatures are unique in that they contain an interval in their name; for example, a ligature that descends by a second would be called a `ligature2`.
@@ -23,18 +21,19 @@ A Neume Component is any of a set of basic neume glyphs `[punctum. inclinatum, l
 
 ---
 # Classification Specifications
-## Component Based
+Each specification will explain in detail the process for naming, and in some cases, the specific classifier grouping settings that should be used during automatic classification.
 
-The component based spec relies on the modularity of neume components to simplify the classification process. There are two variations of this.
+An important note to remember:  
+**Regardless of spec, every glyph variation must recieve a unique class name**
 
-### Split Components
+### Split Component
 This requires the user to split all *complex glyphs* into *simple glyphs* and classify them as singular *neume components*. This can be done inside a workflow by running an image of neumes sequentially through the rodan jobs `cc_analysis` and [`Diagonal Neume Slicing`](https://github.com/DDMAL/diagonal-neume-slicing).
 
 For example, if presented with a **torculus resupinus**, the glyph would be split into 3 *simple glyphs*, classified as 2 punctums and a ligature 2nd as shown below.
 
 | Initial Glyph           | After Splitting       | Classification                                        |
 |:-----------------------:|:---------------------:|:-----------------------------------------------------:|
-|![e_torculus_resupinus]|![p1] ![p2] ![p3]|*neume.punctum,<br>neume.ligature2,<br>neume.punctum<br>*|
+|![e_torculus_resupinus_s]|![p1_s] ![p2_s] ![p3_s]|*neume.punctum,<br>neume.ligature2,<br>neume.punctum<br>*|
 
 After classification, the lists of *simple glyphs* are automatically regrouped into **neumes** based on their relative closeness, and on heuristic observations about `ligature` and `inclinatum` *neume components*. For example, ligatures tend to always attach to any glyph on its immediate right, and inclinatums to any on its left.
 
@@ -45,13 +44,13 @@ The benefits to this approach are:
 
 * The automatic classifier is far faster when no grouping is necessary
 
-### Non-Split
+### Non-Split Component
 This second approach attempts to classify both *simple glyphs* and *complex glyphs* without any pre-classification splitting or grouping. By separating every *neume component* within a *complex glyph* by a contour and interval marking `CI`, *complex glyphs* can be expressed as a combinations of *neume components*. Note that it is not necessary to group complete neumes during classification; the automatic grouping post-process will do this later.
 
 | Initial Glyph  | Classification
 | :------------: | :------------: |
-|![e_torculus_resupinus]|*neume.punctum.u2.<br>ligature2.u2.punctum*|
-| ![e_climacus] | *neume.punctum,<br>neume.inclinatum,<br>neume.inclinatum*|
+|![e_torculus_resupinus_ns]|*neume.punctum.u2.<br>ligature2.u2.punctum*|
+| ![e_climacus_ns] | *neume.punctum,<br>neume.inclinatum,<br>neume.inclinatum*|
 
 There are a few trade-offs between this and the previous approach:
 * Mis-spliting or mis-grouping of glyphs will no longer occur, although the list of glyphs to match will be significantly larger
@@ -62,22 +61,21 @@ There are a few trade-offs between this and the previous approach:
 
 * Runtime will be must faster
 
----
 
-## Neume Based
+### Neume
 | Punctum     | Clivis     | Pes     | Scandicus     | Climacus     | Torculus      | Porrectus      |
 |:-----------:|:----------:|:-------:|:-------------:|:------------:|:-------------:|:--------------:|
 | ![punctum]| ![clivis]| ![pes]| ![scandicus]| ![climacus]| ![torculus] | ![porrectus] |
 
 The Neume based spec requires neumes be fully grouped based on similarity to a finite list of neume shapes. Then the complete neume is classified uniquely based on its specific variation. The primary encoding schema for this is neume component based, leading to a unique class for every possible configuration of *neume components*.  
 
-It is import to note that no grouping post-process is run, as the assumption is all classified neumes are complete. As a result, certain neume cases will results in identical encodings to the `Component Based Non-Split` method.
+It is import to note that no grouping post-process is run, as the assumption is all classified neumes are complete. As a result, many neume cases will appear to encode exactly like the previous `Non-Split Component` method.
 
 
 | Initial Glyph  | Classification
 | :------------: | :------------: |
-|![e_torculus_resupinus]|*neume.punctum.u2.<br>ligature2.u2.punctum*|
-| ![e_climacus] | *neume.punctum.d2.<br>inclinatum.d2.inclinatum*|
+|![e_torculus_resupinus_n]|*neume.punctum.u2.<br>ligature2.u2.punctum*|
+| ![e_climacus_n] | *neume.punctum.d2.<br>inclinatum.d2.inclinatum*|
 
 
 <!-- ### Neume Encoding

@@ -20,7 +20,7 @@ An array of glyph properties
 
 Each element contains `glyph` and `pitch` keywords as shown. `glyph` is generated from a GameraXML image, while `pitch` is constructed through the pitch finding process.
 
-The `JSOMR` output of Heuristic Pitch Finding will contain this section. 
+The `JSOMR` output of **Heuristic Pitch Finding** will contain this section.
 
 **`glyph` keywords**
 
@@ -94,7 +94,7 @@ The `JSOMR` output of Heuristic Pitch Finding will contain this section.
 ### `page`
 Attributes of the original image
 
-The `JSOMR` output of Miyao Staff Finding will contain this section. 
+The `JSOMR` output of **Miyao Staff Finder** will contain this section.
 
 ```
 "page": {
@@ -114,7 +114,7 @@ The `JSOMR` output of Miyao Staff Finding will contain this section.
 An array of staff properties
 
 
-The `JSOMR` output of Miyao Staff Finding will contain this section. 
+The `JSOMR` output of **Staff Processor** will contain this section.
 
 **keywords**
 
