@@ -26,6 +26,7 @@ The `JSOMR` output of **Heuristic Pitch Finding** will contain this section.
 
 | Keyword   | Meaning |
 |-----------|---------|
+| "bounding_box" | the upper left corner position, width, and height of the box that contains the glyph
 | "name"    | class name |
 | "state"   | state from classifier (`AUTO`, `MANUAL`, `UNCLASSIFIED`)|
 

@@ -4,16 +4,15 @@ JSOMR to MEI is deployed as a Rodan [Job Package](https://github.com/DDMAL/Rodan
 
 ## Installing into rodan-docker
 
-1. Clone this directory into `/path/to/rodan_docker/jobs/JSOMR2MEI`
-2. In `/path/to/rodan_docker/docker-compose.job-dev.yml`, add the reference to volumes like so:
+1. Clone this directory into `/path/to/rodan_docker/rodan/draft/JSOMR2MEI`
+2. In `/path/to/rodan_docker/jobs.yml`, add the reference to rodan volumes like so:
 ``` python
-    volumes:
-     - ./jobs/settings.py:/code/rodan/rodan/settings.py
-     - ./jobs/JSOMR2MEI/rodan_job:/code/rodan/rodan/jobs/JSOMR2MEI
+    rodan:
+      volumes:
+       - "./rodan/draft/settings.py:/code/Rodan/rodan/settings.py"
+       - "./rodan/draft/JSOMR2MEI:/code/Rodan/rodan/jobs/JSOMR2MEI"
 ```
-3. If one does not already exist, create a python file called `settings.py` in the rodan jobs folder like so: `/path/to/rodan_docker/jobs/settings.py`
-4. Copy and paste the contents of `settings.py.job_development` into `settings.py`
-5. Add this package path to the Rodan Job Package registration in the `settings.py` file. This should look something like the following
+3. Add this package path to the Rodan Job Package registration in the `settings.py` file. This should look something like the following
 ``` python
 RODAN_JOB_PACKAGES = (
   "rodan.jobs.job1",
@@ -25,6 +24,6 @@ RODAN_JOB_PACKAGES = (
 
 ## Did it work?
 
-Launch docker by running run `docker-compose -f docker-compose.yml -f docker-compose.rodan-dev.yml up`.
+Launch docker by running `docker-compose -f docker-compose.yml -f jobs.yml up`.
 
-If the job was installed correctly, rodan will automatically migrate the changes. Simply open up any workflow from any project, add a new job, and `JSOMR to MEI` should now be listed under jobs. 
+If the job was installed correctly, Rodan will automatically migrate the changes. Simply open up any workflow from any project, add a new job, and `JSOMR to MEI` should now be listed under jobs.
