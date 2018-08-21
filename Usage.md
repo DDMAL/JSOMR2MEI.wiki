@@ -35,7 +35,7 @@ Apply image processing to image of staves. Find staves using Miyao algorithm. Pr
 
 | Jobs | Inputs | Outputs | Notes |
 | :-:  | :-:    | :-:     | :-:   |
-| `Binarization` | *RGB image* | *B&W image* | Any job that converts an RGB image into a ONEBIT or Greyscale image is sufficient. The input image should be an isolated layer of staves. |
+| `Binarization` | *RGB image* | *B&W image* | Any job that converts an RGB image into a ONEBIT image is sufficient. The input image should be an isolated layer of staves. |
 | `Dilation` |  *B&W image* | *Dilated image*| Setting the dilation `Amount` higher than the default of 3 can help in recognizing thin staff lines, but also increases the likelihood of false line positives from noise on the page. In this scenario, it might be helpful to add a `Despeckle` job before or after this job to remove noise. |
 | `Miyao Staff Finder` |  *Dilated image* | *Comprehensive miyao results*|_|
 | `Staff Processor` |  *Comprehensive miyao results* | *JSOMR [`page`, `staves`]* | It is essential that `Interpolation` is set to true. |
@@ -45,7 +45,7 @@ Separate glyphs into connected components. Split into *simple glyphs* (if using 
 
 | Jobs | Inputs | Outputs | Notes |
 | :-:  | :-:    | :-:     | :-:   |
-| `Binarization` | *RGB image* | *B&W image* | Any job that converts an RGB image into a ONEBIT or Greyscale image is sufficient. The input image should be an isolated layer of neumes. |
+| `Binarization` | *RGB image* | *B&W image* | Any job that converts an RGB image into a ONEBIT image is sufficient. The input image should be an isolated layer of neumes. |
 | `CC Analysis` | *B&W image* | *Glyphs*|_|
 | `Diagonal Splitting` | *Glyphs* | *Glyphs* | **Only include this job if using the [Split Component Based](Neume-Classifier-Specifications#split-component) spec.** Use the default settings or see the wiki for an in depth explanation on how to use `diagonal-splitting`.
 | `Classifier` | *Glyphs*<br><br>*Training data*<br><br>*Feature weights* | *Classified Glyphs* | See [classifier specs](Neume-Classifier-Specifications) for more details on how to properly classify training data. |

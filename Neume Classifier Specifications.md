@@ -24,7 +24,7 @@ A Neume Component is any of a set of basic neume glyphs `[punctum. inclinatum, l
 Each specification will explain in detail the process for naming, and in some cases, the specific classifier grouping settings that should be used during automatic classification.
 
 An important note to remember:  
-**Regardless of spec, every glyph variation must recieve a unique class name**
+**Regardless of spec, every glyph variation must receive a unique class name**
 
 ### Split Component
 This requires the user to split all *complex glyphs* into *simple glyphs* and classify them as singular *neume components*. This can be done inside a workflow by running an image of neumes sequentially through the rodan jobs `cc_analysis` and [`Diagonal Neume Slicing`](https://github.com/DDMAL/diagonal-neume-slicing).
@@ -45,7 +45,9 @@ The benefits to this approach are:
 * The automatic classifier is far faster when no grouping is necessary
 
 ### Non-Split Component
-This second approach attempts to classify both *simple glyphs* and *complex glyphs* without any pre-classification splitting or grouping. By separating every *neume component* within a *complex glyph* by a contour and interval marking `CI`, *complex glyphs* can be expressed as a combinations of *neume components*. Note that it is not necessary to group complete neumes during classification; the automatic grouping post-process will do this later.
+This second approach attempts to classify both *simple glyphs* and *complex glyphs* without any pre-classification splitting or grouping. By separating every *neume component* within a *complex glyph* by a contour and interval marking [`CI`](#non-split-component-based), *complex glyphs* can be expressed as a combinations of *neume components*.
+
+To reiterate, only connected components will be classified as a series of *neume components*; glyphs that do not touch but are within the same neume are NOT grouped and classified as separate. The automatic grouping post-process will regroup neumes in a post classifier process.
 
 | Initial Glyph  | Classification
 | :------------: | :------------: |
@@ -69,7 +71,7 @@ There are a few trade-offs between this and the previous approach:
 
 The Neume based spec requires neumes be fully grouped based on similarity to a finite list of neume shapes. Then the complete neume is classified uniquely based on its specific variation. The primary encoding schema for this is neume component based, leading to a unique class for every possible configuration of *neume components*.  
 
-It is import to note that no grouping post-process is run, as the assumption is all classified neumes are complete. As a result, many neume cases will appear to encode exactly like the previous `Non-Split Component` method.
+It is important to note that no grouping post-process should be run, as the assumption is all classified neume glyphs are complete. As a result, many neume cases will appear to encode exactly like the previous `Non-Split Component` method.
 
 
 | Initial Glyph  | Classification
@@ -200,6 +202,19 @@ This case is generalized to include only a list of `CI`'s, and as a result, no m
 | ![p_com_3] | `neume.compound.d2.u2.u2.d4.u2` | | ![p_com_4] | `neume.compound.u2.d2.d2.d2.u2` | -->
 
 ---
+
+## Post-Classifier Grouping
+
+Whenever using the `split/non-split component` method, the classifier will output incomplete neume glyphs, like inclinatums, which are in reality part of a larger neume group. To compensate for this, a post-classifier grouping method is run during MEI generation. This groups certain classified glyphs based on:
+* proximity to another neume,   
+  *This distance is expressed as a proportion of the average punctum width in the settings*
+
+* heuristic observations about general neume patterns
+  * inclinatums are always connected to whatever is on its left
+  * ligatures are always connected whichever neume is on its right
+
+**Note:** This post-classifier grouping should be disabled when using the `neume` spec, even though it normally doesn't falsely group neume components.
+___
 
 ## Syntax Cheat Sheet
 The following naming formulas demonstrate how to properly name neumes in the interactive classifier for each spec. Keywords used in these formulas that should be replaced with the proper context specific information as explained below. Each colored outline refers to a glyph grouping, multiple colors implying multiple split glyphs.
