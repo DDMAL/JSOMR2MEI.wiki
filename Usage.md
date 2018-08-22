@@ -47,7 +47,7 @@ Separate glyphs into connected components. Split into *simple glyphs* (if using 
 | :-:  | :-:    | :-:     | :-:   |
 | `Binarization` | *RGB image* | *B&W image* | Any job that converts an RGB image into a ONEBIT image is sufficient. The input image should be an isolated layer of neumes. |
 | `CC Analysis` | *B&W image* | *Glyphs*|_|
-| `Diagonal Splitting` | *Glyphs* | *Glyphs* | **Only include this job if using the [Split Component Based](Neume-Classifier-Specifications#split-component) spec.** Use the default settings or see the wiki for an in depth explanation on how to use `diagonal-splitting`.
+| `Diagonal Neume Slicing` | *Glyphs* | *Glyphs* | **Only include this job if using the [Split Component Based](Neume-Classifier-Specifications#split-component) spec.** Use the default settings or see the [wiki](https://github.com/DDMAL/diagonal-neume-slicing/wiki/Usage) for an in depth explanation.
 | `Classifier` | *Glyphs*<br><br>*Training data*<br><br>*Feature weights* | *Classified Glyphs* | See [classifier specs](Neume-Classifier-Specifications) for more details on how to properly classify training data. |
 
 ##### 3. Pitchfinding & Mei generation
