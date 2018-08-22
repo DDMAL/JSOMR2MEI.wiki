@@ -1,4 +1,4 @@
-A [JSON](http://json-schema.org/) format for temporarily storing [OMR](https://en.wikipedia.org/wiki/Optical_music_recognition) attributes of a page before [MEI](http://music-encoding.org/) generation
+**JSOMR** is a [JSON](http://json-schema.org/) format used as an intermediate format between pitch finding and [MEI](http://music-encoding.org/) generation. Unlike [GameraXML](https://gamera.informatik.hsnr.de/docs/gamera-docs/xml_format.html), JSOMR contains no images, minimizing the amount of encoded information to only [OMR](https://en.wikipedia.org/wiki/Optical_music_recognition) attributes that are necessary to generate the MEI. This also means that if and when MEI versions update, only the translation from JSOMR to MEI requires maintenance.
 
 ---
 
