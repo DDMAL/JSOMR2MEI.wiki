@@ -35,12 +35,12 @@ For example, if presented with a single connected component **torculus resupinus
 |:-----------------------:|:---------------------:|:-----------------------------------------------------:|
 |![e_torculus_resupinus_s]|![p1_s] ![p2_s] ![p3_s]|*neume.punctum,<br>neume.oblique2,<br>neume.punctum<br>*|
 
-After classification, the lists of *simple glyphs* are automatically regrouped into **neumes** based on their relative closeness, and on heuristic observations about `oblique` and `inclinatum` *neume components*. For example, obliques always attach to any glyph on its immediate right, and inclinatums to any on its left.
+After classification, the lists of *primitive glyphs* are automatically regrouped into **neumes** based on their relative closeness, and on heuristic observations about `oblique` and `inclinatum` *neume components*. For example, obliques always attach to any glyph on its immediate right, and inclinatums to any on its left.
 
-The benefits to this approach are:
+The benefits of this approach are:
 * The bounding box of each component is isolated and thus *neume components* within a neume can be more accurately positioned
 
-* Any neume shape composed of only *neume components* can be classified without any complete examples
+* Any neume shape composed of only *neume components* can be classified without previous examples of the neume category
 
 * The automatic classifier is far faster when no grouping is necessary
 
