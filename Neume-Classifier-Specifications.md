@@ -31,7 +31,7 @@ This requires the user to split all *complex glyphs* into *simple glyphs* and cl
 
 For example, if presented with a single connected component **torculus resupinus**, the glyph would be split into three *primitive glyphs*, classified as two punctums and a ligature oblique descending a second, as shown below.
 
-| Initial Glyph           | After Splitting       | After splitting labels                                        |
+| Initial Glyph           | Primitive glyps after splitting       | After splitting labels                                        |
 |:-----------------------:|:---------------------:|:-----------------------------------------------------:|
 |![e_torculus_resupinus_s]|![p1_s] ![p2_s] ![p3_s]|*neume.punctum,<br>neume.oblique2,<br>neume.punctum<br>*|
 
