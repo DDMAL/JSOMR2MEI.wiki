@@ -29,7 +29,7 @@ An important note:
 ### Split Component
 This requires the user to split all *complex glyphs* into *simple glyphs* and classify them as singular *neume components*. This can be done inside a workflow by running an image of neumes sequentially through the rodan jobs `cc_analysis` and [`Diagonal Neume Slicing`](https://github.com/DDMAL/diagonal-neume-slicing).
 
-For example, if presented with a **torculus resupinus**, the glyph would be split into 3 *simple glyphs*, classified as 2 punctums and an oblique 2nd as shown below.
+For example, if presented with a single connected component **torculus resupinus**, the glyph would be split into three *primitive glyphs*, classified as two punctums and a ligature oblique descending a second, as shown below.
 
 | Initial Glyph           | After Splitting       | Classification                                        |
 |:-----------------------:|:---------------------:|:-----------------------------------------------------:|
