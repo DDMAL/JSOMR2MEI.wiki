@@ -38,7 +38,7 @@ Apply image processing to image of staves. Find staves using Miyao algorithm. Pr
 | `Binarization` | *RGB image* | *B&W image* | Any job that converts an RGB image into a ONEBIT image is sufficient. The input image should be an isolated layer of staves. |
 | `Dilation` |  *B&W image* | *Dilated image*| Setting the dilation `Amount` higher than the default of 3 can help in recognizing thin staff lines, but also increases the likelihood of false line positives from noise on the page. In this scenario, it might be helpful to add a `Despeckle` job before or after this job to remove noise. |
 | `Miyao Staff Finder` |  *Dilated image* | *Comprehensive miyao results*|_|
-| `Staff Processor` (a.k.a. aOMR Miyao Staff Finding job) |  *Comprehensive miyao results* | *JSOMR [`page`, `staves`]* | It is essential that `Interpolation` is set to true. |
+| `Staff Processor` (a.k.a. `aOMR Miyao Staff Finding` job) |  *Comprehensive miyao results* | *JSOMR [`page`, `staves`]* | It is essential that `Interpolation` is set to true. |
 
 ##### 2. Glyph Separation & Classification
 Separate glyphs into connected components. Split into *simple glyphs* (if using the Split Component Based spec). Regroup and classify glyphs in preparation of pitch finding next.
