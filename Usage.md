@@ -28,7 +28,7 @@ This informs how to correctly translate neume classes into its corresponding MEI
 
 Example of one possible workflow in the context of Rodan:
 
-![OMR_wf_rodan]
+![images/OMR_wf.png]
 
 The exact process for converting image layers into MEI is highly dependant upon the [classifier spec](Neume-Classifier-Specifications) to be used. Each spec has different needs and works best under certain conditions. However the basic workflow of the OMR process can be generalized into the following steps:
 
